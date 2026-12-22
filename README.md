@@ -48,7 +48,27 @@ The project demonstrates how different CPU scheduling algorithms manage processe
 
 It provides a practical and visual way to understand important Operating Systems concepts.
 
+## 🖥️ Application Screenshots
 
+### 1. Dashboard
+
+The main dashboard provides an overview of CPU Arena and its available scheduling algorithms.
+
+![CPU Arena Dashboard](screenshots/dashboard.png)
+
+### 2. Simulator
+
+Configure processes, select scheduling algorithms, and customize simulation parameters.
+
+![CPU Scheduling Simulator](screenshots/simulator.png)
+
+### 3. Performance Analysis & Gantt Chart
+
+Visualize process execution and analyze scheduling performance through interactive Gantt Charts and performance metrics.
+
+![Gantt Chart and Performance Overview](screenshots/gantt-chart.png)
+
+---
 
 \## ✨ Features
 
