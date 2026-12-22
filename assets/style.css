@@ -1,0 +1,569 @@
+
+/* ==========================================
+   CPU ARENA - MIDNIGHT PRO
+========================================== */
+
+/* Main Application */
+
+.stApp {
+    background: #151A2D;
+    color: #F1F2FA;
+    font-family: Arial, sans-serif;
+}
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+section[data-testid="stSidebar"] {
+    background: #101426 !important;
+    border-right: 1px solid #292E49;
+    width: 88px !important;
+    min-width: 88px !important;
+    max-width: 88px !important;
+}
+
+section[data-testid="stSidebar"] > div {
+    padding: 1rem 0.5rem;
+}
+
+section[data-testid="stSidebar"] [data-testid="stSidebarContent"] {
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.sidebar-logo {
+    font-size: 30px;
+    text-align: center;
+    padding-top: 8px;
+    padding-bottom: 5px;
+}
+
+.sidebar-brand {
+    color: #A99AFF;
+    font-size: 9px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.sidebar-bottom {
+    color: #69718D;
+    font-size: 8px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    margin-top: 30px;
+}
+
+/* Navigation Buttons */
+
+section[data-testid="stSidebar"] .stButton {
+    display: flex;
+    justify-content: center;
+}
+
+section[data-testid="stSidebar"] .stButton button {
+    width: 48px !important;
+    min-width: 48px !important;
+    height: 48px !important;
+    min-height: 48px !important;
+    padding: 0 !important;
+    margin: 7px auto !important;
+
+    background: #202A40;
+    color: #AEB7D0;
+    border: 1px solid #303956;
+    border-radius: 14px;
+
+    font-size: 23px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+section[data-testid="stSidebar"] .stButton button:hover {
+    background: #302A55;
+    color: #FFFFFF;
+    border-color: #7663D8;
+    transform: translateY(-2px);
+}
+
+section[data-testid="stSidebar"] .stButton button[kind="primary"] {
+    background: linear-gradient(135deg, #7663D8, #5546A8);
+    color: #FFFFFF;
+    border: 1px solid #8B7BEA;
+    box-shadow: 0 4px 16px rgba(118, 99, 216, 0.25);
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: #292E49;
+    margin: 15px 0;
+}
+
+
+/* ==========================================
+   TITLES
+========================================== */
+
+.page-eyebrow {
+    color: #8B7BEA;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.main-title {
+    color: #FFFFFF;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #929BB8;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+h1, h2, h3 {
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+}
+
+p {
+    color: #B8BED4;
+}
+
+label {
+    color: #C3C7DA !important;
+}
+
+
+/* ==========================================
+   HERO CARD
+========================================== */
+
+.hero-card {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: linear-gradient(
+        120deg,
+        #292448 0%,
+        #202A40 65%,
+        #22213D 100%
+    );
+
+    border: 1px solid #5546A8;
+    border-radius: 18px;
+    padding: 30px 34px;
+    margin: 12px 0 30px 0;
+    min-height: 190px;
+}
+
+.hero-content {
+    max-width: 720px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-tag {
+    color: #A99AFF;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero-card h2 {
+    color: #FFFFFF;
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.hero-card p {
+    color: #C3C7DA;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.hero-symbol {
+    color: rgba(169, 154, 255, 0.12);
+    font-size: 90px;
+    font-weight: 900;
+    letter-spacing: -8px;
+    padding-right: 20px;
+}
+
+
+/* ==========================================
+   OVERVIEW CARDS
+========================================== */
+
+.overview-card {
+    background: #202A40;
+    border: 1px solid #303956;
+    border-radius: 15px;
+    padding: 19px;
+    min-height: 155px;
+    transition: all 0.2s ease;
+}
+
+.overview-card:hover {
+    border-color: #7663D8;
+    transform: translateY(-3px);
+}
+
+.overview-icon {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.overview-icon.purple {
+    background: rgba(118, 99, 216, 0.18);
+    color: #A99AFF;
+}
+
+.overview-icon.cyan {
+    background: rgba(57, 185, 201, 0.15);
+    color: #39B9C9;
+}
+
+.overview-icon.green {
+    background: rgba(88, 182, 138, 0.15);
+    color: #58B68A;
+}
+
+.overview-number {
+    color: #FFFFFF;
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 2px;
+}
+
+.overview-label {
+    color: #D9DCEF;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.overview-note {
+    color: #858DAA;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+
+/* ==========================================
+   ALGORITHM CARDS
+========================================== */
+
+.algorithm-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    background: #202A40;
+    border: 1px solid #303956;
+    border-radius: 12px;
+
+    padding: 14px 16px;
+    margin-bottom: 11px;
+    min-height: 75px;
+
+    transition: all 0.2s ease;
+}
+
+.algorithm-card:hover {
+    background: #252F48;
+    border-color: #7663D8;
+}
+
+.algorithm-number {
+    color: #8B7BEA;
+    font-size: 13px;
+    font-weight: 800;
+    background: #302A55;
+    border-radius: 8px;
+    padding: 9px;
+}
+
+.algorithm-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.algorithm-name {
+    color: #F1F2FA;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.algorithm-description {
+    color: #858DAA;
+    font-size: 11px;
+}
+
+.algorithm-type {
+    color: #A99AFF;
+    background: rgba(118, 99, 216, 0.12);
+    border-radius: 7px;
+    padding: 5px 8px;
+    font-size: 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* ==========================================
+   SIMULATOR CONFIGURATION
+========================================== */
+
+.config-info {
+    background: #202A40;
+    border: 1px solid #303956;
+    border-radius: 10px;
+    padding: 9px 13px;
+    margin-top: 27px;
+    color: #858DAA;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.config-info strong {
+    color: #A99AFF;
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   PROCESS INPUT TABLE
+========================================== */
+
+.table-header {
+    color: #858DAA;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding: 7px 3px;
+}
+
+.process-id {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #302A55;
+    color: #B8AAFF;
+
+    border: 1px solid #5546A8;
+    border-radius: 9px;
+
+    min-height: 38px;
+    width: 42px;
+
+    font-size: 13px;
+    font-weight: 800;
+    margin-top: 1px;
+}
+
+/* Compact number inputs */
+
+div[data-testid="stNumberInput"] {
+    margin-bottom: 0;
+}
+
+div[data-testid="stNumberInput"] input {
+    background: #202A40 !important;
+    color: #F1F2FA !important;
+    border: 1px solid #303956 !important;
+    border-radius: 9px !important;
+    min-height: 38px;
+    font-size: 13px;
+}
+
+div[data-testid="stNumberInput"] button {
+    background: #29334C !important;
+    color: #B8BED4 !important;
+    border: none !important;
+}
+
+div[data-testid="stNumberInput"] button:hover {
+    background: #5546A8 !important;
+    color: white !important;
+}
+
+
+/* ==========================================
+   SELECT BOX
+========================================== */
+
+.stSelectbox div[data-baseweb="select"] {
+    background: #202A40 !important;
+    border-radius: 10px !important;
+}
+
+.stSelectbox div[data-baseweb="select"] * {
+    color: #F1F2FA !important;
+}
+
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.stButton > button {
+    background: linear-gradient(135deg, #7663D8, #5546A8);
+    color: #FFFFFF;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 0.65rem 1.2rem;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: #8B7BEA;
+    color: #FFFFFF;
+    border-color: #A99AFF;
+    transform: translateY(-1px);
+}
+
+.stButton > button:focus {
+    box-shadow: 0 0 0 2px rgba(118, 99, 216, 0.3);
+}
+
+
+/* ==========================================
+   METRIC CARDS
+========================================== */
+
+div[data-testid="stMetric"] {
+    background: #202A40;
+    border: 1px solid #303956;
+    padding: 19px;
+    border-radius: 14px;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #AEB7D0;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #A99AFF;
+    font-weight: 800;
+}
+
+
+/* ==========================================
+   DATAFRAME
+========================================== */
+
+div[data-testid="stDataFrame"] {
+    background: #202A40;
+    border: 1px solid #303956;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+/* ==========================================
+   DEFINITION CARDS
+========================================== */
+
+.definition-card {
+    background: #202A40;
+    border: 1px solid #303956;
+    border-left: 3px solid #7663D8;
+    border-radius: 10px;
+    padding: 13px 16px;
+    margin-bottom: 10px;
+}
+
+.definition-card strong {
+    color: #A99AFF;
+    font-size: 13px;
+}
+
+.definition-card p {
+    color: #AEB7D0;
+    font-size: 12px;
+    margin: 5px 0 0 0;
+}
+
+
+/* ==========================================
+   DIVIDERS & ALERTS
+========================================== */
+
+hr {
+    border-color: #303956;
+}
+
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+
+/* ==========================================
+   GANTT CHART
+========================================== */
+
+div[data-testid="stPlotlyChart"] {
+    background: #151A2D;
+    border: 1px solid #303956;
+    border-radius: 14px;
+    padding: 8px;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .main-title {
+        font-size: 27px;
+    }
+
+    .hero-card {
+        padding: 22px;
+    }
+
+    .hero-card h2 {
+        font-size: 21px;
+    }
+
+    .hero-symbol {
+        display: none;
+    }
+
+    .algorithm-type {
+        display: none;
+    }
+}
