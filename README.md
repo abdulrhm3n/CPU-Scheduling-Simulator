@@ -1,124 +1,172 @@
-\# CPU Arena – CPU Scheduling Simulator
+\# ⚡ CPU Arena – CPU Scheduling Simulator
 
 
 
-An interactive CPU Scheduling Simulator built using Python and Streamlit.
+\\<p align="center">
+
+\&#x20; \\<strong>An Interactive CPU Scheduling Simulator\\</strong>
+
+\&#x20; \\<br>
+
+\&#x20; Explore, simulate, and visualize CPU scheduling algorithms through a modern interactive interface.
+
+\\</p>
 
 
 
-\## Overview
+\\<p align="center">
+
+\&#x20; \\<img src="\[https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\\\&logoColor=white)" />
+
+\&#x20; \\<img src="\[https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit\&logoColor=white](https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit\\\&logoColor=white)" />
+
+\&#x20; \\<img src="\[https://img.shields.io/badge/Data-Pandas-150458?logo=pandas\&logoColor=white](https://img.shields.io/badge/Data-Pandas-150458?logo=pandas\\\&logoColor=white)" />
+
+\&#x20; \\<img src="\[https://img.shields.io/badge/Charts-Plotly-3F4F75?logo=plotly\&logoColor=white](https://img.shields.io/badge/Charts-Plotly-3F4F75?logo=plotly\\\&logoColor=white)" />
+
+\&#x20; \\<img src="\[https://img.shields.io/badge/Version-1.0-purple](https://img.shields.io/badge/Version-1.0-purple)" />
+
+\\</p>
 
 
 
-CPU Arena is a desktop-friendly web application that demonstrates how different CPU scheduling algorithms work. It allows users to create processes, configure scheduling parameters, visualize execution, and analyze performance.
+\---
 
 
 
-\## Features
+\## 📌 Overview
 
 
 
-\- Implementation of 7 CPU Scheduling Algorithms:
+\*\*CPU Arena\*\* is an interactive CPU Scheduling Simulator developed using Python and Streamlit.
 
-&#x20; - First Come First Serve (FCFS)
 
-&#x20; - Shortest Job First (SJF)
 
-&#x20; - Shortest Remaining Time First (SRTF)
+The project demonstrates how different CPU scheduling algorithms manage processes and allocate CPU time. Users can configure processes, select scheduling algorithms, visualize execution through Gantt Charts, and evaluate algorithm performance using standard scheduling metrics.
 
-&#x20; - Round Robin (RR)
 
-&#x20; - Priority Scheduling (Non-Preemptive)
 
-&#x20; - Priority Scheduling (Preemptive)
+It provides a practical and visual way to understand important Operating Systems concepts.
 
-&#x20; - Priority with Round Robin
+
+
+\## ✨ Features
+
+
+
+\- \*\*7 CPU Scheduling Algorithms\*\* implemented.
 
 \- Interactive process configuration.
 
-\- Gantt Chart visualization.
+\- Support for Arrival Time, Burst Time, and Priority.
 
-\- Performance metrics:
+\- Configurable Time Quantum for Round Robin algorithms.
 
-&#x20; - Completion Time (CT)
+\- Dynamic Gantt Chart visualization.
 
-&#x20; - Turnaround Time (TAT)
+\- Performance analysis and comparison.
 
-&#x20; - Waiting Time (WT)
+\- Calculation of scheduling metrics.
 
-&#x20; - Response Time (RT)
+\- Modern dark-themed user interface.
 
-\- Dark professional user interface.
-
-
-
-\## Technologies Used
+\- Modular and organized Python code structure.
 
 
 
-\- Python
-
-\- Streamlit
-
-\- Pandas
-
-\- Plotly
+\## 🧠 Implemented Algorithms
 
 
 
-\## Installation and Usage
+| Algorithm            | Type           | Description                                            |
+
+| -------------------- | -------------- | ------------------------------------------------------ |
+
+| FCFS                 | Non-Preemptive | Executes processes in arrival order.                   |
+
+| SJF                  | Non-Preemptive | Selects the process with the shortest burst time.      |
+
+| SRTF                 | Preemptive     | Selects the process with the shortest remaining time.  |
+
+| Round Robin          | Preemptive     | Allocates CPU time using a fixed time quantum.         |
+
+| Priority Scheduling  | Non-Preemptive | Executes the highest-priority available process.       |
+
+| Priority Scheduling  | Preemptive     | Allows higher-priority processes to preempt execution. |
+
+| Priority Round Robin | Combined       | Combines priority scheduling with Round Robin.         |
 
 
 
-1\. Clone the repository:
+\*\*Priority Convention:\*\* A smaller priority number represents a higher priority.
 
 
 
-&#x20;  ```bash
-
-&#x20;  git clone YOUR\_REPOSITORY\_URL
-
-&#x20;  ```
+\## 📊 Performance Metrics
 
 
 
-2\. Navigate to the project directory:
+CPU Arena calculates the following metrics for every process:
 
 
 
-&#x20;  ```bash
+| Metric                | Meaning                                      |
 
-&#x20;  cd CPU-Scheduling-Simulator
+| --------------------- | -------------------------------------------- |
 
-&#x20;  ```
+| Completion Time (CT)  | Time when a process finishes execution.      |
 
+| Turnaround Time (TAT) | Total time spent in the system.              |
 
+| Waiting Time (WT)     | Total time a process spends waiting.         |
 
-3\. Install dependencies:
-
-
-
-&#x20;  ```bash
-
-&#x20;  pip install -r requirements.txt
-
-&#x20;  ```
+| Response Time (RT)    | Time from arrival until first CPU execution. |
 
 
 
-4\. Run the application:
+\### Formulas
 
 
 
-&#x20;  ```bash
+\- \*\*Turnaround Time:\*\* `TAT = CT - AT`
 
-&#x20;  streamlit run app.py
+\- \*\*Waiting Time:\*\* `WT = TAT - BT`
 
-&#x20;  ```
+\- \*\*Response Time:\*\* `RT = First Start Time - AT`
 
 
 
-\## Project Structure
+Where:
+
+
+
+\- AT = Arrival Time
+
+\- BT = Burst Time
+
+
+
+The simulator also calculates average Waiting Time, Turnaround Time, and Response Time.
+
+
+
+\## 🛠️ Technologies Used
+
+
+
+\- \*\*Python\*\* – Core programming language.
+
+\- \*\*Streamlit\*\* – Interactive web application framework.
+
+\- \*\*Pandas\*\* – Data organization and result presentation.
+
+\- \*\*Plotly\*\* – Interactive Gantt Chart visualization.
+
+\- \*\*Git \& GitHub\*\* – Version control and project hosting.
+
+
+
+\## 📁 Project Structure
 
 
 
@@ -126,15 +174,61 @@ CPU Arena is a desktop-friendly web application that demonstrates how different 
 
 CPU-Scheduling-Simulator/
 
+│
+
 ├── algorithms/
+
+│   ├── fcfs.py
+
+│   ├── sjf.py
+
+│   ├── srtf.py
+
+│   ├── rr.py
+
+│   ├── priority.py
+
+│   ├── priority\_preemptive.py
+
+│   └── priority\_rr.py
+
+│
 
 ├── core/
 
+│   └── process.py
+
+│
+
 ├── visualization/
+
+│   └── gantt\_chart.py
+
+│
 
 ├── tests/
 
+│   ├── test\_fcfs.py
+
+│   ├── test\_sjf.py
+
+│   ├── test\_srtf.py
+
+│   ├── test\_rr.py
+
+│   ├── test\_priority.py
+
+│   ├── test\_priority\_preemptive.py
+
+│   └── test\_priority\_rr.py
+
+│
+
 ├── assets/
+
+│   └── style.css
+
+│
 
 ├── app.py
 
@@ -148,11 +242,191 @@ CPU-Scheduling-Simulator/
 
 
 
-\## Learning Objectives
+\## 🚀 Installation \& Setup
 
 
 
-This project demonstrates practical understanding of CPU scheduling concepts, algorithm implementation, process management, and performance evaluation.
+Follow these steps to run CPU Arena locally.
+
+
+
+\### 1. Clone the Repository
+
+
+
+```bash
+
+git clone https://github.com/abdulrhm3n/CPU-Scheduling-Simulator.git
+
+```
+
+
+
+\### 2. Navigate to the Project Directory
+
+
+
+```bash
+
+cd CPU-Scheduling-Simulator
+
+```
+
+
+
+\### 3. Create a Virtual Environment (Optional but Recommended)
+
+
+
+```bash
+
+python -m venv venv
+
+```
+
+
+
+Activate it:
+
+
+
+\*\*Windows:\*\*
+
+
+
+```bash
+
+venv\\Scripts\\activate
+
+```
+
+
+
+\*\*Linux / macOS:\*\*
+
+
+
+```bash
+
+source venv/bin/activate
+
+```
+
+
+
+\### 4. Install Dependencies
+
+
+
+```bash
+
+pip install -r requirements.txt
+
+```
+
+
+
+\### 5. Run the Application
+
+
+
+```bash
+
+streamlit run app.py
+
+```
+
+
+
+The application will open in your browser.
+
+
+
+\## 🧪 Running Tests
+
+
+
+The project includes individual test modules for the implemented scheduling algorithms.
+
+
+
+Run a test using:
+
+
+
+```bash
+
+python -m tests.test\_fcfs
+
+```
+
+
+
+Replace `test\_fcfs` with the corresponding test module to test another algorithm.
+
+
+
+\## 🎯 Learning Objectives
+
+
+
+This project was developed to strengthen practical understanding of:
+
+
+
+\- Operating Systems and process scheduling.
+
+\- Preemptive and non-preemptive algorithms.
+
+\- Process state and CPU allocation.
+
+\- Scheduling performance evaluation.
+
+\- Python application development.
+
+\- Software modularity and testing.
+
+\- Data visualization.
+
+
+
+\## 🔮 Future Improvements
+
+
+
+Potential future enhancements include:
+
+
+
+\- Algorithm performance comparison dashboard.
+
+\- Exporting simulation results.
+
+\- More advanced process scheduling scenarios.
+
+\- Additional scheduling algorithms.
+
+\- Improved interactive visualizations.
+
+
+
+\## 👨‍💻 Author
+
+
+
+\*\*Abdulrahman Yasser\*\*
+
+
+
+Computer Science Student | Interested in Software Development, Data Science, and Artificial Intelligence.
+
+
+
+\## 🔗 Project Repository
+
+
+
+\[CPU Arena – CPU Scheduling Simulator](https://github.com/abdulrhm3n/CPU-Scheduling-Simulator)
 
 
 
@@ -160,5 +434,7 @@ This project demonstrates practical understanding of CPU scheduling concepts, al
 
 
 
-Developed as part of Operating Systems coursework.
+\\<p align="center">   ⭐ If you find this project useful, consider giving it a star!   \\<br>\\<br>   \\<strong>CPU Arena — Understand Scheduling. Visualize Execution. Analyze Performance.\\</strong> \\</p>
+
+
 
