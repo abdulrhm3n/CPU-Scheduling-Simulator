@@ -298,7 +298,7 @@ Computer Science Student | Interested in Software Development, Artificial Intell
 ## 🔗 Project Links
 
 - **GitHub Repository:** https://github.com/abdulrhm3n/CPU-Scheduling-Simulator
-
+- **Live Demo:** https://cpu-arena-simulator.streamlit.app/
 ---
 
 <p align="center">
